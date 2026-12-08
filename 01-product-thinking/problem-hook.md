@@ -6,33 +6,33 @@
 
 ## 1. Chosen scenario
 
-**Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
+**Path:** RouteLogic Velocity (B2B)
 
-_One line on why you picked it._
+The whole group was recommended to pick this scenario for better and effective collaboration in the group.
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+> If we do nothing for 12 months, the company risks losing its competitive advantage as customers increasingly prioritise operational simplicity and speed over feature richness. Declining frontline adoption could lead to enterprise customer churn, revenue loss and reduced market share. RouteLogic risks becoming an expensive, feature-rich legacy platform while leaner competitors establish themselves as the preferred solution for everyday logistics operations.
 
 ## 3. The moment of misery
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+> The user is currently forced to relying on spreadsheets, Google Maps, messaging applications and manual workarounds to manage deliveries, coordinate drivers and resolve real-time operational issues. Instead of RouteLogic being their primary operational tool, users may be treating it as an administrative system for recording information after the actual work has been completed.
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+> We must solve the growing risk of customer churn, revenue loss and declining market competitiveness by addressing the unnecessary product complexity that slows frontline fleet coordinators in performing their everyday operational tasks.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+> For frontline fleet coordinators, we will deliver a simplified, intuitive and faster operational experience through RouteLogic Velocity, while preserving advanced enterprise capabilities, because declining user adoption and the growing threat of leaner competitors demand immediate action to restore customer confidence, protect revenue and regain competitive advantage.
 
 ## 6. Cold-read self-review
 
