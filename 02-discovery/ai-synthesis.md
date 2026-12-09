@@ -121,4 +121,4 @@ The central finding for RouteLogic Velocity is that **the product's competitive 
 - **Did it smooth over a critical frustration into a generic bullet point?:** Yes, upto some extent
 - **Did the AI try to suggest features or a roadmap despite the constraints?:** no
 - **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** No logic leak around new feature suggestion
-- **Logic leak / hallucination #2:** Bit generalization of the pain points
+- **Logic leak / hallucination #2:** Bit generalization of the pain points and executive summary more than 3 sentences unlike instructed.
