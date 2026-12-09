@@ -14,7 +14,7 @@ The whole group was recommended to pick this scenario for better and effective c
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company risks losing its competitive advantage as customers increasingly prioritise operational simplicity and speed over feature richness. Declining frontline adoption could lead to enterprise customer churn, revenue loss and reduced market share. RouteLogic risks becoming an expensive, feature-rich legacy platform while leaner competitors establish themselves as the preferred solution for everyday logistics operations.
+> If we do nothing for 12 months, the company risks losing its competitive advantage as customers increasingly prioritise operational simplicity and speed over feature richness. Declining frontline adoption could lead to enterprise customer churn, revenue loss and reduced market share.
 
 ## 3. The moment of misery
 
@@ -38,11 +38,9 @@ _Who it's for, the new value, and why it's urgent to launch now._
 
 _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, that's your data._
 
-| Question | Your answer |
-|---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes, its high business risk and requires immediate action plan.
+- **Is the moment of misery a systemic problem or just an edge case?:** Its a systemic problem.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** It removes the identified obstacle and its not a generic feature.
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
