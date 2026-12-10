@@ -20,7 +20,7 @@
 # Hypothesis & Success Metrics (Module 3)
 
 ## Pre-work · Hypothesis check
-- **Role , who you are solving for (from M2):** The Fleet Dispatcher
+- **Role , who you are solving for (from M2):** The Fleet Coordinator
 - **Goal , what this user is ultimately trying to achieve:** Coordinate fleet operations quickly and accurately through a single, reliable and intuitive platform, without unnecessary administrative effort or external workarounds.
 - **Friction / moment of misery , the specific pain blocking their goal:** When the dispatcher reassigns a route, the updated instructions take 8–15 minutes to reach the driver, who may already be travelling in the wrong direction. Combined with outdated delivery statuses and unnecessary product complexity, this forces the dispatcher to rely on WhatsApp for real-time coordination rather than RouteLogic.
 - **Current workaround , the external tool or manual process they rely on (M2):** Due to delayed route reassignments and unreliable delivery status updates, the fleet dispatcher uses WhatsApp as an alternative real-time coordination system, while RouteLogic becomes a secondary administrative system.
