@@ -1,6 +1,5 @@
 # GTM Strategy & Success Dashboard
 
-# GTM Launch Plan, RouteLogic (B2B)
 
 | Field | Value |
 |---|---|
